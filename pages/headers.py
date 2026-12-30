@@ -17,8 +17,8 @@ class Headers:
     def validating_the_visibility_of_accountsNdList(self):
         expect(self.accountNdListBtn).to_contain_text("Account & Lists")
 
-    def fill_serachBox(self):
-        self.searchBox.fill("iphone")
+    def fill_serachBox(self, product):
+        self.searchBox.fill(product)
 
     def click_On_GO(self):
         self.goBtn.click()
